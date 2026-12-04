@@ -8,3 +8,4 @@ A collection of lab work from the course.
 | [Lab 3 - App Prototype](Lab%203%20-%20App%20Prototype/) | Memo and Thunkable links for the WOC marketing dashboard app prototype |
 | [Lab 7 - Finance Process Website](Lab%207%20-%20Finance%20Process%20Website/) | Northstar Finance invoice-process website in three drafts (`index_v1.html` – `index_v3.html`), screenshots, and the lab report |
 | [Lab 8 - Organizational Analysis](Lab%208%20-%20Organizational%20Analysis/) | Nike social media organizational analysis, AI assistant screenshots, and reflection |
+| [Lab 10 - Decathlon AI Proposal](Lab%2010%20-%20Decathlon%20AI%20Proposal/) | Executive proposal for AI sporting goods classification at Decathlon |
