@@ -6,7 +6,7 @@ We compared three options against four criteria: cost, fit, scalability and risk
 
 | Criteria | Option A: Better shared spreadsheets | Option B: Rental-management SaaS | Option C: Custom-built system |
 | --- | --- | --- | --- |
-| **Cost** | Lowest: almost free | Monthly subscription per location (vendor quotes to be confirmed in the first 30 days) | Highest: build cost plus ongoing upkeep |
+| **Cost** | Lowest: almost free | About $150–$200/month for all three stores (Booqable Scale: $149/mo billed yearly, includes multi-location; Checkfront: about $99/mo plus a 3% online booking fee). Final quotes confirmed in the first 30 days. | Highest: build cost plus ongoing upkeep |
 | **Fit** | Weak: can't lock an item across locations or require an inspection step | Strong: bookings, inventory, inspections and payments built in | Strong, but only after months of development |
 | **Scalability** | Low: breaks down as volume and locations grow | High: add locations and users as needed | Medium: depends on a developer |
 | **Risk** | High: today's errors continue | Low to medium: vendor dependence, reduced by regular data export | High: budget, timeline and key-person risk |
