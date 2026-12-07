@@ -22,7 +22,7 @@
 
 ### Slide 1: One system for every rental
 
-(~45 sec) Good morning. We're Diego, Vincent, Sawyer, Charlie, Garrett and Kaeden, and our track was digital transformation for WOC, an outdoor equipment rental business with three locations: Park City, Downtown Salt Lake and Sandy. Our recommendation in one sentence is on the screen: move WOC off disconnected spreadsheets and onto one cloud rental platform with shared inventory, a required damage check-in, and a live dashboard, and prove it with a pilot at Sandy. Over the next ten minutes we'll show you the data behind that, the process we'd change, the technology we'd use, the risks, a working prototype, and the rollout plan.
+(~45 sec) Good morning. We're Sawyer, Charlie, Garrett, Kaeden and Diego. Our teammate Vincent couldn't be here today. Our track was digital transformation for WOC, an outdoor equipment rental business with three locations: Park City, Downtown Salt Lake and Sandy. Our recommendation in one sentence is on the screen: move WOC off disconnected spreadsheets and onto one cloud rental platform with shared inventory, a required damage check-in, and a live dashboard, and prove it with a pilot at Sandy. Over the next ten minutes we'll show you the data behind that, the process we'd change, the technology we'd use, the risks, a working prototype, and the rollout plan.
 
 ### Slide 2: WOC runs three locations on disconnected, manual records
 
