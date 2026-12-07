@@ -29,7 +29,7 @@ The five required lab artifacts are **Labs 2, 3, 7, 8 and 10**, plus the **final
 | **Lab 7** Vibe-coded prototype | [`M07-Process-Map-and-Vibe-Coded-Prototype`](M07-Process-Map-and-Vibe-Coded-Prototype/) | `index_v1.html` → `index_v3.html`, `PROMPT_LOG.md`, `screenshots/`, Lab 7 report, `process-map.md` | A working AI-built web prototype in three iterations with the full prompt log, plus WOC's current-state and future-state process maps |
 | **Lab 8** CRM and AI interaction test | [`M08-CRM-and-AI-Interaction-Test`](M08-CRM-and-AI-Interaction-Test/) | Lab 8 PDF | AI assistant setup, test outputs, a failure case and human-review rules. This is the basis for WOC's AI inquiry assistant. |
 | **Lab 10** AI opportunity proposal | [`M10-AI-Image-Classification-Proposal`](M10-AI-Image-Classification-Proposal/) | Executive proposal (.docx) | Image-classification test with Teachable Machine. This is a future option for photo-based damage checks at WOC's return counter. |
-| **Final presentation** | [`Presentation`](Presentation/) | `presentation-outline.md` (+ slide export) | 12-slide executive presentation: slide-by-slide outline mapped to the rubric, and the full speaker script |
+| **Final presentation** | [`Presentation`](Presentation/) | `WOC Digital Transformation - Executive Recommendation.pdf`, `presentation-outline.md` | The 12-slide executive presentation (PDF), plus a slide-by-slide outline mapped to the rubric and the full speaker script |
 
 ### Supporting analysis
 
