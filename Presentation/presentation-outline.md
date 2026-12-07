@@ -8,7 +8,7 @@
 | 1 | One system for every rental | B1 | — |
 | 2 | WOC runs three locations on disconnected, manual records | B1 | WOC rental dataset (woc_track_a_rentals), Milestones 0–1 and Lab 2 Tableau analysis |
 | 3 | Every error costs WOC money, time or trust | B1 | Milestone 1 stakeholder analysis; WOC rental dataset |
-| 4 | The data points to a process problem, not a demand problem | B2 | Milestone 2 Tableau dashboard (Lab 2), WOC rental dataset |
+| 4 | The data points to a process problem, not a demand problem | B2 | Lab 2 Tableau dashboard (Book2.twb), WOC rental dataset |
 | 5 | Today: three bottlenecks between the booking and the dashboard | B3 | Milestone 7 current-state process map |
 | 6 | Tomorrow: one platform closes each bottleneck | B3 | Milestone 3 digital solution concept (Lab 3 WOC dashboard app) |
 | 7 | We recommend an off-the-shelf rental platform | B3 | Applies the Lab 10 build-vs-buy and sourcing analysis to WOC (cost, fit, scalability, risk) |
@@ -34,7 +34,7 @@
 
 ### Slide 4: The data points to a process problem, not a demand problem
 
-(~70 sec) This is our Tableau dashboard from Milestone 2. Three views. First, rentals by location, broken out by return status. What a manager should notice is Sandy: 34 of its 155 rentals came back damaged, the most of any store. Second, double-booking errors. They show up across equipment categories, not in one spot, which tells us it's the system, not one careless employee. Third, rentals over time. Volume is steady, so WOC doesn't have a demand problem; it has a tracking problem. That's the link back to our problem statement. Two honest limitations: this is a sample dataset, and the damage flag only exists if staff record it, so the data tells us where damage happens but not why. Our solution fixes that by making the inspection a required step.
+(~70 sec) This is our Tableau dashboard from Lab 2. Three views. First, rentals by location, colored by return status. What a manager should notice is Sandy: 34 of its 155 rentals came back damaged, the most of any store; Downtown SLC had 23. Second, double-booking errors by location and equipment category. They appear at all three stores and across most gear types, so this is a system problem, not one careless employee. And Sandy is the worst again, with 8 double-booked backpacks. That's why we pilot at Sandy. Third, rentals over time: about 70 to 90 rentals a month, steady. WOC doesn't have a demand problem; it has a tracking problem. That connects straight back to our problem statement. Honest limitations: it's sample data, damage flags only exist if staff record them, and we caught a bug in our own dashboard. The "rented while damaged" count shows zero because our formula looked for "YES" in capitals while the data says "Yes". That's exactly the kind of data-quality issue a single system with required fields prevents.
 
 ### Slide 5: Today: three bottlenecks between the booking and the dashboard
 
