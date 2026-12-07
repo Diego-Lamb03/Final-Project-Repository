@@ -1,6 +1,6 @@
 # Milestone 12: Implementation Plan
 
-**Approach:** prove the platform at Sandy, the location with the highest damage rate (34 of 155 rentals, about 22%), and then roll it out to Park City and Downtown SLC.
+**Approach:** prove the platform at Sandy, the location with the highest damage rate (34 of 155 rentals, about 22%), and then roll it out to Park City and Downtown SLC. This follows the pilot-first approach and KPI targets from our Lab 10 proposal (Parts 1 and 5): start with a limited pilot, not a company-wide rollout.
 
 | Phase | Actions | Owner | Success metrics |
 | --- | --- | --- | --- |

@@ -11,11 +11,11 @@
 | 4 | The data points to a process problem, not a demand problem | B2 | Milestone 2 Tableau dashboard (Lab 2), WOC rental dataset |
 | 5 | Today: three bottlenecks between the booking and the dashboard | B3 | Milestone 7 current-state process map |
 | 6 | Tomorrow: one platform closes each bottleneck | B3 | Milestone 3 digital solution concept (Lab 3 WOC dashboard app) |
-| 7 | We recommend an off-the-shelf rental platform | B3 | Milestone 5 platform evaluation (cost, fit, scalability, risk) |
+| 7 | We recommend an off-the-shelf rental platform | B3 | Applies the Lab 10 build-vs-buy and sourcing analysis to WOC (cost, fit, scalability, risk) |
 | 8 | AI use case: an inquiry assistant with a human in the loop | B4 | Milestone 8 CRM and AI interaction test (Lab 8) |
 | 9 | Four risks we will control from day one | B5 | Milestone 9 risk register |
 | 10 | We’ve already built this kind of tool, in three iterations | B6 | Milestone 10 prototype (Lab 7: index_v1.html → index_v3.html) |
-| 11 | Prove it at Sandy, then roll out to every store | B7 | Milestone 12 implementation plan |
+| 11 | Prove it at Sandy, then roll out to every store | B7 | Follows the Lab 10 pilot-first approach and KPI targets, applied to WOC |
 | 12 | Approve a 90-day pilot at Sandy | Close | — |
 
 ## Speaker script
@@ -46,7 +46,7 @@
 
 ### Slide 7: We recommend an off-the-shelf rental platform
 
-(~55 sec) We evaluated three options against the Milestone 5 criteria: cost, fit, scalability and risk. Option one, just improving the spreadsheets, is the cheapest, but it can't lock an item or force an inspection, so the errors continue. Option three, building a custom system, would fit perfectly eventually, but it's the most expensive and riskiest for a business WOC's size. Option two, an off-the-shelf rental-management platform, is the clear winner: bookings, inventory, inspections and payments are already built in, it scales as WOC adds stores, and the main risk, depending on a vendor, we control by exporting our data regularly. We'd shortlist two or three vendors and confirm pricing during the first 30 days.
+(~55 sec) This is the same build-versus-buy thinking we used in Lab 10, where we compared building in-house against outsourcing for an AI pilot. For WOC, we evaluated three options against cost, fit, scalability and risk. Option one, just improving the spreadsheets, is the cheapest, but it can't lock an item or force an inspection, so the errors continue. Option three, building a custom system, would fit perfectly eventually, but it's the most expensive and riskiest for a business WOC's size. Option two, an off-the-shelf rental-management platform, is the clear winner: bookings, inventory, inspections and payments are already built in, it scales as WOC adds stores, and the main risk, depending on a vendor, we control by exporting our data regularly. We'd shortlist two or three vendors and confirm pricing during the first 30 days.
 
 ### Slide 8: AI use case: an inquiry assistant with a human in the loop
 
@@ -62,7 +62,7 @@
 
 ### Slide 11: Prove it at Sandy, then roll out to every store
 
-(~55 sec) Here's how we'd roll it out, from Milestone 12. In the first 30 days, the owner and GM pick a vendor, barcode Sandy's inventory, and write the damage and fee policy. Success means a signed vendor and every item at Sandy tagged. In days 60 to 90, we pilot at Sandy, because that's where the data showed the biggest damage problem. The Sandy manager owns it. We go live with bookings and photo inspection, train staff, and connect Tableau. Success is zero double bookings and the damage rate falling from 22 percent toward our target. From six to twelve months, we roll out to Park City and Downtown, add the AI assistant with human approval, and review risks every quarter. The biggest adoption challenge is that staff are used to spreadsheets, so Sandy's staff become the champions who train the other stores, and the inspection is built into check-in, so it replaces work instead of adding it.
+(~55 sec) Here's how we'd roll it out. It follows the same pilot-first approach we recommended in Lab 10: prove it small with clear KPI targets before rolling it out company-wide. In the first 30 days, the owner and GM pick a vendor, barcode Sandy's inventory, and write the damage and fee policy. Success means a signed vendor and every item at Sandy tagged. In days 60 to 90, we pilot at Sandy, because that's where the data showed the biggest damage problem. The Sandy manager owns it. We go live with bookings and photo inspection, train staff, and connect Tableau. Success is zero double bookings and the damage rate falling from 22 percent toward our target. From six to twelve months, we roll out to Park City and Downtown, add the AI assistant with human approval, and review risks every quarter. The biggest adoption challenge is that staff are used to spreadsheets, so Sandy's staff become the champions who train the other stores, and the inspection is built into check-in, so it replaces work instead of adding it.
 
 ### Slide 12: Approve a 90-day pilot at Sandy
 

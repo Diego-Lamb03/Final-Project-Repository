@@ -2,7 +2,7 @@
 
 **Decision:** which technology should WOC use to replace manual, per-location rental tracking?
 
-We compared three options against four criteria: cost, fit, scalability and risk.
+We compared three options against four criteria: cost, fit, scalability and risk. This applies the build-vs-buy and sourcing analysis from our Lab 10 proposal (Parts 3–4) to WOC.
 
 | Criteria | Option A: Better shared spreadsheets | Option B: Rental-management SaaS | Option C: Custom-built system |
 | --- | --- | --- | --- |
